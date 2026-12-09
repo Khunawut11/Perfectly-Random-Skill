@@ -1,0 +1,14 @@
+{
+  "className": "Sound",
+  "properties": {
+    "RollOffMinDistance": 25.0,
+    "Volume": 3.5,
+    "RollOffMode": "LinearSquare",
+    "AudioContent": "rbxassetid://6767836089",
+    "RollOffMaxDistance": 100.0,
+    "SerializedOverrides": {
+      "BinaryString": ""
+    },
+    "SourceAssetId": 8880135546.0
+  }
+}

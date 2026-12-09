@@ -1,0 +1,11 @@
+{
+  "className": "Sound",
+  "properties": {
+    "Volume": 2.0,
+    "RollOffMode": "InverseTapered",
+    "AudioContent": "rbxassetid://108711133499127",
+    "SerializedOverrides": {
+      "BinaryString": ""
+    }
+  }
+}

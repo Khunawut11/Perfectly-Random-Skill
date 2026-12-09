@@ -1,0 +1,13 @@
+{
+  "className": "Sound",
+  "properties": {
+    "Volume": 5.0,
+    "AudioContent": "rbxassetid://8595984380",
+    "PlaybackSpeed": 1.100000023841858,
+    "RollOffMaxDistance": 500.0,
+    "SerializedOverrides": {
+      "BinaryString": ""
+    },
+    "SourceAssetId": 2900270536.0
+  }
+}

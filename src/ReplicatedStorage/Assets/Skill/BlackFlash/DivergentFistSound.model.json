@@ -1,0 +1,11 @@
+{
+  "className": "Sound",
+  "properties": {
+    "Volume": 5.0,
+    "AudioContent": "rbxassetid://99870427335243",
+    "SerializedOverrides": {
+      "BinaryString": ""
+    },
+    "SourceAssetId": 9116272906.0
+  }
+}
